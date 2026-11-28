@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#2563EB">
+  <meta name="description"
+        content="StudyStudio - Your personal study planner">
+
+  <title>StudyStudio | Student Life Manager</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">S</div>
+        <div>
+          <h1>StudyStudio</h1>
+          <p>Your Personal Learning Space</p>
+        </div>
+      </div>
+
+      <button class="profile-button" aria-label="Profile">
+        👤
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+      <!-- Home Screen -->
+      <section id="home-screen" class="screen active">
+
+        <div class="welcome-section">
+          <p class="greeting">WELCOME BACK 👋</p>
+          <h2>नमस्ते, Student!</h2>
+          <p>आज कुछ नया सीखते हैं।</p>
+        </div>
+
+        <!-- Daily Progress -->
+        <section class="progress-card">
+          <p class="card-label">YOUR DAILY PROGRESS</p>
+          <h2>Keep Going! 🚀</h2>
+          <p>Small steps make big achievements.</p>
+
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+
+          <p class="progress-caption">0% Completed</p>
+        </section>
+
+        <!-- Feature Cards -->
+        <div class="section-heading">
+          <h2>My Workspace</h2>
+          <p>अपनी पढ़ाई मैनेज करें</p>
+        </div>
+
+        <div class="feature-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>My Tasks</h3>
+            <p>Manage your daily tasks</p>
+            <button data-screen="tasks">Explore →</button>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>Timetable</h3>
+            <p>Plan your study schedule</p>
+            <button data-screen="timetable">Explore →</button>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>My Notes</h3>
+            <p>Save important notes</p>
+            <button data-screen="notes">Explore →</button>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⏱️</div>
+            <h3>Focus Timer</h3>
+            <p>Improve your concentration</p>
+            <button data-screen="timer">Explore →</button>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- Tasks Screen -->
+      <section id="tasks-screen" class="screen">
+        <h2>My Tasks ✅</h2>
+        <p>अपने daily tasks मैनेज करें।</p>
+        <div id="tasks-content"></div>
+      </section>
+
+      <!-- Timetable Screen -->
+      <section id="timetable-screen" class="screen">
+        <h2>My Timetable 📅</h2>
+        <p>अपना study schedule बनाएँ।</p>
+        <div id="timetable-content"></div>
+      </section>
+
+      <!-- Notes Screen -->
+      <section id="notes-screen" class="screen">
+        <h2>My Notes 📝</h2>
+        <p>अपने जरूरी notes सेव करें।</p>
+        <div id="notes-content"></div>
+      </section>
+
+      <!-- Timer Screen -->
+      <section id="timer-screen" class="screen">
+        <h2>Focus Timer ⏱️</h2>
+        <p>पढ़ाई पर ध्यान लगाएँ।</p>
+        <div id="timer-content"></div>
+      </section>
+
+      <!-- Profile Screen -->
+      <section id="profile-screen" class="screen">
+        <h2>My Profile 👤</h2>
+        <p>StudyStudio की settings।</p>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Main navigation">
+
+      <button class="nav-item active" data-screen="home">
+        <span>🏠</span>
+        <small>Home</small>
+      </button>
+
+      <button class="nav-item" data-screen="tasks">
+        <span>✅</span>
+        <small>Tasks</small>
+      </button>
+
+      <button class="nav-item" data-screen="timetable">
+        <span>📅</span>
+        <small>Study</small>
+      </button>
+
+      <button class="nav-item" data-screen="notes">
+        <span>📝</span>
+        <small>Notes</small>
+      </button>
+
+      <button class="nav-item" data-screen="profile">
+        <span>👤</span>
+        <small>Profile</small>
+      </button>
+
+    </nav>
+
+  </div>
+
+</body>
+  </html>
+  
